@@ -35,11 +35,13 @@
 #### Mugs
 
 * Use mugs marketed for "sublimation"
+* Currrent batch has max 210x100 mm image size in press (8.25 x 4 inches)
 
 #### Metal photo rectangles
 
 * There is usually a coating that has to be removed before heat pressing
 * Press at 360F for 90 seconds
+  * Test for Laura: 400F 60 seconds
 
 #### Mouse pads
 
