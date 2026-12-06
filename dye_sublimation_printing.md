@@ -35,7 +35,9 @@
 #### Mugs
 
 * Use mugs marketed for "sublimation"
-* Currrent batch has max 210x100 mm image size in press (8.25 x 4 inches)
+* Current batch has max 210x100 mm image size in press (8.25 x 4 inches)
+* (Works OK) Press at 350F (set 310F on mug press) for 150 seconds
+* (Try next) Press at 360F (set 320F on mug press) for 160 seconds
 
 #### Metal photo rectangles
 
