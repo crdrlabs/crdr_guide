@@ -31,6 +31,7 @@
 
 * At least 65% polyester
 * Light colored material
+* Press at 380F for 45 seconds
 
 #### Mugs
 
