@@ -12,7 +12,7 @@ quantities such as voltage decay rate, period, and frequency.
 
 ## Precautions
 
-**Use this oscilloscope only for low-voltage electronics.**
+**Use this USB oscilloscope only for low-voltage electronics.**
 
 If you are unsure whether a circuit is safe to measure, stop and ask for help.
 
@@ -45,7 +45,7 @@ If you are unsure whether a circuit is safe to measure, stop and ask for help.
 ### Attenuating probes
 
 There's a 10x setting on the probe itself.  When using that setting, the voltage
-will be 10x the reading on the scope, unless you compensate on the scope.
+will be 10x the reading on the screen, unless you compensate via the software.
 
 ---------------------------------------------------------------------------
 
@@ -75,7 +75,7 @@ The Hantek has a built-in calibration signal which is a good sanity check.
 #### Displaying the signal
 
 * Set the CH1 probe to 1x
-* Connect the CH1 probe ground to the calibration signal terminal
+* Connect the CH1 probe ground to the calibration ground terminal
 * Connect the CH1 probe tip to the calibration signal terminal
 * Set up CH1 appropriately in OpenHantek
   * Enable CH1
