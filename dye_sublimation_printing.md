@@ -36,9 +36,9 @@
 #### Mugs
 
 * Use mugs marketed for "sublimation"
+* Leave a little border on the dye sub paper so ink doesn't get on press
 * Current batch has max 210x100 mm image size in press (8.25 x 4 inches)
-* (Works OK) Press at 350F (set 310F on mug press) for 150 seconds
-* (Try next) Press at 360F (set 320F on mug press) for 160 seconds
+* Press at 360F (set 320F on mug press) for 160 seconds
 
 #### Metal photo rectangles
 
@@ -50,7 +50,7 @@
 
 * White polyester fabric coated
 * Small mouse pad is 180x220 mm
-  * Print slightly larger so the whole surface is covered
+  * Print slightly larger so the whole surface is covered by image
 * Press at 360F for 65 seconds
 
 ## Steps
