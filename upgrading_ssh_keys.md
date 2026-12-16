@@ -233,13 +233,16 @@ Hopefully they'll figure out a smooth path that just works for everybody.
 
 #### Classical
 
-However, for now, you can at least regenerate for more hardened classical
-crypto keys, which it's unlikely an OS upgrade will do for you:
+For now, you may wish to regenerate more hardened classical crypto keys, which
+the OS vendor upgrades will probably not do for you:
 
 ```
 ssh-keygen -t ecdsa -b 384 -f /etc/ssh/ssh_host_ecdsa_key
 ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key
 ```
+
+BUT NOTE: that can cause ssh `known_hosts` failures for hosts that memorized
+the old keys.  Be aware of the potential disruption.
 
 #### Hybrid
 
