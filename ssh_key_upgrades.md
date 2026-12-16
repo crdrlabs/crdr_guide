@@ -16,10 +16,10 @@ It's recommended that you read the whole guide before taking any action.
 
 ### Specific key algorithms to migrate away from
 
-* P-256 ECDH (for key exchange)
-* P-256 ECDSA (for signing)
-* ED25519 (for key exchange)
-* Curve25519 (for signing)
+* P-256 ECDH
+* P-256 ECDSA
+* ED25519
+* Curve25519
 
 ### TLDR simple plan
 
