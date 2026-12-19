@@ -182,7 +182,7 @@ ssh-keygen -t ecdsa -b 521
 
 ### Updating
 
-Add the .pub contents to `authorized_keys` as usual, adjust .config to prefer
+Add the .pub contents to `authorized_keys` as usual, adjust `config` to prefer
 the new key for the destinations of interest, test with ssh -v, make sure it
 all works before removing the old key from `authorized_keys` at the destination.
 
